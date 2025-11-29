@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HLA LITE</title>
+
+    <style>
+        /* خلفية متحركة */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Traditional Arabic, sans-serif;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            text-align: center;
+            overflow: hidden;
+            background: linear-gradient(135deg, #0a0a0a, #1c1c1c, #0f0f0f);
+            background-size: 400% 400%;
+            animation: gradientMove 10s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        h1 {
+            font-size: 3rem;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px #ffffff80;
+            animation: pop 1.4s ease;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0.5); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        p {
+            max-width: 700px;
+            font-size: 1.2rem;
+            margin: 10px 20px;
+            line-height: 1.8;
+            opacity: 0.9;
+            animation: fade 1.5s ease;
+        }
+
+        @keyframes fade {
+            0% { opacity: 0; transform: translateY(20px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .container {
+            padding: 25px;
+            border-radius: 20px;
+            border: 2px solid #ffffff20;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 25px #ffffff20;
+            width: 90%;
+            max-width: 600px;
+            animation: glow 4s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            0% { box-shadow: 0 0 20px #ffffff20; border-color: #ffffff25; }
+            100% { box-shadow: 0 0 30px #ffffff40; border-color: #ffffff50; }
+        }
+
+        .buttons {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            width: 100%;
+            align-items: center; /* يجعل الأزرار في المركز */
+        }
+
+        .btn {
+            background: #ffffff15;
+            padding: 15px;
+            border-radius: 14px;
+            backdrop-filter: blur(6px);
+            font-size: 1.1rem;
+            border: 1px solid #ffffff30;
+            cursor: pointer;
+            transition: 0.3s;
+            text-align: center;
+            width: 80%;          /* عرض الأزرار */
+            max-width: 350px;    /* يمنعها من أن تصبح كبيرة */
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+            background: #ffffff30;
+            box-shadow: 0 0 15px #ffffff40;
+        }
+
+        a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* موبايل */
+        @media (max-width: 500px) {
+            h1 { font-size: 2.2rem; }
+            p { font-size: 1.05rem; }
+            .container { padding: 18px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>HLA LITE</h1>
+
+        <p>
+            يريد أغلب لاعبي فري فاير شحن جواهر لشراء الأحداث والشخصيات أو حتى الملابس،
+            نوفر لكم هذا الموقع الذي يمكنكم من شحن الجواهر مجاناً، فقط قم بتسجيل الدخول بحساب اللعبة.
+        </p>
+
+        <div class="buttons">
+            <a href="logingoogle.html" class="btn">تسجيل دخول مع جوجل</a>
+            <a href="‏‏loginfacebook.html" class="btn">تسجيل دخول مع فيسبوك</a>
+            <a href="‏‏loginX.html" class="btn">تسجيل دخول مع X (تويتر)</a>
+        </div>
+    </div>
+
+</body>
+</html>
